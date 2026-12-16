@@ -140,7 +140,7 @@ const projects = [
   {
     name: "Master Click",
     description:
-      "A local business listing and used-item marketplace built end to end, including the AWS server setup. It has WhatsApp OTP login, Razorpay payments and Google Maps search.",
+      "A local business listing and used-item marketplace built end to end, with WhatsApp OTP login, Razorpay payments and Google Maps search. I also handled its server: AWS setup, Linux, Nginx, deployment and maintenance.",
     tags: [
       {
         name: "FastAPI",
@@ -165,12 +165,11 @@ const projects = [
     ],
     image: masterclick,
     source_code_links: {},
-    live_link: "https://masterclick.in",
   },
   {
     name: "nuBot (AI Assistant)",
     description:
-      "An LLM assistant inside a project management platform that answers from the platform's complete live data. It uses function calling that adds features without raising AI cost. Built at Nucore, so the code is private.",
+      "An LLM assistant that answers from the platform's complete live data. It uses function calling designed to add features without raising AI cost. Built at Nucore Software Solutions.",
     tags: [
       {
         name: "LLM",
@@ -193,40 +192,71 @@ const projects = [
     source_code_links: {},
   },
   {
-    name: "Eduflow (LMS)",
+    name: "FitMyJob",
     description:
-      "Eduflow is a role-based Learning Management System (LMS) for efficient course management and student engagement. Admins can create courses, upload videos, and assign tasks, while students can enroll, view content, and submit assignments. Eduflow features secure JWT authentication and a scalable architecture.",
+      "A job portal. I worked on its Django backend as part of a team, integrated OpenAI to extract data from resumes and auto-fill candidate profiles, and built scheduled background jobs using APScheduler.",
     tags: [
       {
         name: "Django",
         color: "blue-text-gradient",
       },
       {
-        name: "Django restframework",
+        name: "PostgreSQL",
         color: "white-text-gradient",
       },
       {
-        name: "react vite",
+        name: "OpenAI",
         color: "pink-text-gradient",
       },
       {
-        name: "Aws",
-        color: "blue-text-gradient",
+        name: "APScheduler",
+        color: "green-text-gradient",
       },
-
     ],
-    image: eduflow,
-    source_code_links: {
-  frontend: "https://github.com/Dilshad0001/frontend-eduflow-react",
-  backend: "https://github.com/Dilshad0001/backend-eduflow-django",
-},
-live_link: "https://main.dlqfsrk4ru0i8.amplifyapp.com/"
-
+    image: fitmyjob,
+    source_code_links: {},
   },
   {
     name: "Job Journey",
     description:
-      "Job Journey is a job-tracking platform built with microservices. It lets users log applications, track statuses, and manage their job search. The auth service supports OTP login, Google/GitHub OAuth, and the project is Dockerized for easy deployment. A real-time chat system and job tracking modules are fully implemented.",
+      "A microservices job tracking app built with Django, PostgreSQL and React.js screens, using Docker, Redis, Celery and AWS.",
+    tags: [
+      {
+        name: "Django",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "React",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "Microservices",
+        color: "green-text-gradient",
+      },
+      {
+        name: "Docker",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "Redis",
+        color: "white-text-gradient",
+      },
+      {
+        name: "Celery",
+        color: "green-text-gradient",
+      },
+      {
+        name: "AWS",
+        color: "blue-text-gradient",
+      },
+    ],
+    image: jobjourney,
+    source_code_links: {},
+  },
+  {
+    name: "Eduflow (LMS)",
+    description:
+      "A learning management system built with Django, PostgreSQL and React.js screens, using Docker, Redis, Celery and AWS.",
     tags: [
       {
         name: "Django",
@@ -241,72 +271,20 @@ live_link: "https://main.dlqfsrk4ru0i8.amplifyapp.com/"
         color: "blue-text-gradient",
       },
       {
-        name: "Microservice",
+        name: "Redis",
+        color: "white-text-gradient",
+      },
+      {
+        name: "Celery",
         color: "green-text-gradient",
-      },
-      {
-        name: "Oauth",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "celery",
-        color: "green-text-gradient",
-      },
-            {
-        name: "Django Channels",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "WebSockets",
-        color: "pink-text-gradient",
       },
       {
         name: "AWS",
         color: "blue-text-gradient",
       },
     ],
-    image: jobjourney,
-    source_code_links: {
-  frontend: "https://github.com/Dilshad0001/jobtrack_project_frontend",
-  backend: "https://github.com/Dilshad0001/jobjourney_backend",
-},
-
-
-
-
-  },
-  {
-    name: "FitMyJob",
-    description:
-      "FitMyJob is a live job portal that connects job seekers with employers. I worked on its Django backend as part of a team, added OpenAI resume data extraction to auto-fill candidate profiles, and built scheduled background jobs with APScheduler.",
-    tags: [
-      {
-        name: "Django",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "Psql",
-        color: "white-text-gradient",
-      },
-      {
-        name: "DRF",
-        color: "green-text-gradient",
-      },
-      {
-        name: "OpenAI",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "APScheduler",
-        color: "green-text-gradient",
-      },
-
-    ],
-    image: fitmyjob,
+    image: eduflow,
     source_code_links: {},
-
-
-
   },
 ];
 
