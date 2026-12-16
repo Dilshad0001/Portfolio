@@ -21,10 +21,11 @@ const Hero = () => {
         {/* Hero Text */}
         <div className="mt-28 md:mt-5 z-10 absolute top-[450px] left-[100px] md:top-[40px] md:left-[100px]">
           <h1 className={`${styles.heroHeadText} text-white`}>
-            Hi, I'm <span className="text-[#915EFF]">Dillshad</span>
+            Hi, I'm <span className="text-[#915EFF]">Dilshad</span>
           </h1>
           <p className={`${styles.heroSubText} mt-2 text-white-100`}>
-            Python Full-stack Developer <br className="sm:block hidden" />
+            Python Backend Developer <br className="sm:block hidden" />
+            &amp; AI Engineer
           </p>
         </div>
       </div>

@@ -25,7 +25,7 @@ const useGsap = (elementRef, animation, delay = 0) => {
   }, [elementRef, animation, delay]);
 };
 
-const ServiceCard = ({ index, title, icon }) => {
+const ServiceCard = ({ index, title, icon, Icon }) => {
   const cardRef = useRef(null);
   useGsap(
     cardRef,
@@ -43,11 +43,15 @@ const ServiceCard = ({ index, title, icon }) => {
         className="w-full green-pink-gradient p-[1px] rounded-[20px] shadow-card"
       >
         <div className="bg-tertiary rounded-[20px] py-5 px-12 min-h-[280px] flex justify-evenly items-center flex-col">
-          <img
-            src={icon}
-            alt="web-development"
-            className="w-16 h-16 object-contain"
-          />
+          {Icon ? (
+            <Icon className="w-16 h-16 text-[#915EFF]" />
+          ) : (
+            <img
+              src={icon}
+              alt={title}
+              className="w-16 h-16 object-contain"
+            />
+          )}
           <h3 className="text-white text-[20px] font-bold text-center">
             {title}
           </h3>
@@ -88,8 +92,7 @@ const About = () => {
         ref={paragraphRef}
         className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]"
       >
-I'm a dedicated full-stack Python developer with a strong foundation in Django, Django REST Framework, React.js, and PostgreSQL. I specialize in building scalable backend systems and dynamic, responsive user interfaces using modern tools like Tailwind CSS . With a background in Mechanical Engineering and full-stack training, I bring both analytical thinking and hands-on coding skills to real-world web applications. I'm passionate about clean, maintainable code and enjoy solving complex problems through creative, tech-driven solutions.
-Let’s collaborate to bring your ideas to life through reliable and high-performing web platforms!
+I'm a Python backend developer and AI engineer with 2+ years of experience building APIs, LLM features and email systems using Python, Flask, FastAPI, Django and PostgreSQL. At Nucore I build nuBot, an AI assistant that answers from live platform data using function calling, along with SLA reporting and email ticketing systems. I deploy and run applications on AWS, and I have working knowledge of Angular and React.js. I moved into software from Mechanical Engineering, and it shows in how I work: I break problems down logically, look for the root cause instead of the quick patch, and care about the details that keep software fast, reliable and affordable to run.
       </p>
 
       <div className="mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 justify-items-center gap-10">

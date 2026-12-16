@@ -33,12 +33,19 @@ const Tech = () => {
     <section>
       <div className="tech-icons-wrapper flex flex-row flex-wrap justify-center gap-10">
         {technologies.map((technology) => (
-          <div className="w-28 h-28" key={technology.name}>
-            <img
-              src={technology.icon}
-              alt={technology.name}
-              className="tech-icon w-full h-full object-contain"
-            />
+          <div className="w-28 h-28" key={technology.name} title={technology.name}>
+            {technology.Icon ? (
+              <technology.Icon
+                className="tech-icon w-full h-full p-3"
+                style={{ color: technology.color }}
+              />
+            ) : (
+              <img
+                src={technology.icon}
+                alt={technology.name}
+                className="tech-icon w-full h-full object-contain"
+              />
+            )}
           </div>
         ))}
       </div>

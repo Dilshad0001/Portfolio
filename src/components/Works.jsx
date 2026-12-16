@@ -60,6 +60,7 @@ const ProjectCard = ({
           <div className="absolute flex flex-col gap-2 justify-start items-start m-3 card-img_hover
                         top-[160px] sm:left-[100px] lg:left-[180px]">
             {/* Frontend GitHub */}
+            {source_code_links.frontend && (
             <div
               onClick={() => window.open(source_code_links.frontend, "_blank")}
               // className="black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer absolute left-[410px] top-[0px] lg:-left-[50px] lg:top-[13px] md:left-[90px]  sm:left-[10px]"
@@ -75,8 +76,10 @@ left-[200px] top-[10px] lg:top-[13px]"
                 className="w-1/2 h-1/2 object-contain"
               />
             </div>
+            )}
 
             {/* Backend GitHub */}
+            {source_code_links.backend && (
             <div
               onClick={() => window.open(source_code_links.backend, "_blank")}
               className="black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer absolute
@@ -91,6 +94,7 @@ left-[260px] top-[10px] lg:top-[13px]"
                 className="w-1/2 h-1/2 object-contain"
               />
             </div>
+            )}
 
             {/* Live Demo */}
             {live_link && (
@@ -172,7 +176,7 @@ const Works = () => {
 
       <div className="w-full flex">
         <p className="mt-3 text-secondary text-[17px] max-w-3xl leading-[30px]">
-          Following projects showcase my skills and experience through real-world examples of my work. Each project is briefly described with links to code repositories and live demos. It reflects my ability to solve complex problems, work with different technologies, and manage projects effectively.
+          Real projects from my work and my own builds, from an AI assistant that answers from live data to a marketplace I built and deployed end to end. Where the code is public, each project links to its repository or live demo.
         </p>
       </div>
 
