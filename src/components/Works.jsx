@@ -176,7 +176,7 @@ const Works = () => {
 
       <div className="w-full flex">
         <p className="mt-3 text-secondary text-[17px] max-w-3xl leading-[30px]">
-          Real projects from my work and my own builds, from an AI assistant that answers from live data to a marketplace I built and deployed end to end. Where the code is public, each project links to its repository or live demo.
+          Projects from my work experience, from an AI assistant that answers from live data to a marketplace I built and deployed end to end.
         </p>
       </div>
 
