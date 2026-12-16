@@ -23,6 +23,7 @@ import eduflow from "../assets/tech/eduflow.png"
 import fitmyjob from "../assets/tech/fitmyjob.png"
 import masterclick from "../assets/tech/masterclick.svg"
 import nuhive from "../assets/tech/nuhive.svg"
+import olacredit from "../assets/tech/olacredit.svg"
 
 
 import BridgeonLogo from "../assets/company/bridgeonLogo.jpg";
@@ -52,7 +53,7 @@ const services = [
     Icon: FaServer,
   },
   {
-    title: "AI Engineer (LLM, RAG)",
+    title: "AI Engineer",
     Icon: TbBrain,
   },
   {
@@ -192,6 +193,35 @@ const projects = [
       },
     ],
     image: nuhive,
+    source_code_links: {},
+  },
+  {
+    name: "Ola Credit",
+    description:
+      "A fintech application. I built its secure REST APIs with Django REST Framework, integrated Experian, MetaMap, Samsung Knox and payment APIs, and built credit scoring, customer onboarding and finance approval workflows.",
+    tags: [
+      {
+        name: "Django REST Framework",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "PostgreSQL",
+        color: "white-text-gradient",
+      },
+      {
+        name: "Experian",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "MetaMap",
+        color: "green-text-gradient",
+      },
+      {
+        name: "Samsung Knox",
+        color: "blue-text-gradient",
+      },
+    ],
+    image: olacredit,
     source_code_links: {},
   },
   {
