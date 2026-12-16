@@ -1,30 +1,29 @@
 
 import {
-  backend,
-  mobile,
-  web,
-  css,
-  git,
-  html,
-  javascript,
   reactjs,
-  tailwind,
   redis,
-  
 } from '../assets'
-import { SiDocker, SiPostgresql, SiDjango } from "react-icons/si";
-import { FaPython, FaAws } from "react-icons/fa";
-import { TbApi } from "react-icons/tb";
+import {
+  SiFlask,
+  SiFastapi,
+  SiPostgresql,
+  SiCelery,
+  SiLinux,
+  SiNginx,
+  SiOpenai,
+  SiAngular,
+} from "react-icons/si";
+import { FaServer, FaAws } from "react-icons/fa";
+import { TbBrain } from "react-icons/tb";
 import python from "../assets/tech/python.png"
 import django from "../assets/tech/django.png"
-import sql from "../assets/tech/Sql Server.png"
 import Docker from "../assets/tech/docker.png"
-import microservice from "../assets/tech/Microservice.png"
 import Aws from "../assets/tech/aws.svg"
 import eduflow from "../assets/tech/eduflow.png"
 import fitmyjob from "../assets/tech/fitmyjob.png"
-import velvora from "../assets/tech/velvora.png"
 import jobjourney from "../assets/tech/jobjourney.png"
+import masterclick from "../assets/tech/masterclick.svg"
+import nubot from "../assets/tech/nubot.svg"
 
 
 import BridgeonLogo from "../assets/company/bridgeonLogo.jpg";
@@ -50,52 +49,86 @@ export const navLinks = [
 
 const services = [
   {
-    title: "Full-Stack Developer",
-    icon: web,
+    title: "Python Backend Developer",
+    Icon: FaServer,
   },
   {
-    title: "Frontend Developer",
-    icon: mobile,
+    title: "AI Engineer (LLM, RAG)",
+    Icon: TbBrain,
   },
   {
-    title: "Backend Developer",
-    icon: backend,
+    title: "Cloud & Server (AWS)",
+    Icon: FaAws,
   },
 ];
 const technologies = [
-  { name: "HTML 5", icon: html },
-  { name: "CSS 3", icon: css },
-  { name: "JavaScript", icon: javascript },
-  { name: "React JS", icon: reactjs },
+  { name: "Python", icon: python },
+  { name: "Django", icon: django },
+  { name: "Flask", Icon: SiFlask, color: "#ffffff" },
+  { name: "FastAPI", Icon: SiFastapi, color: "#05998b" },
+  { name: "PostgreSQL", Icon: SiPostgresql, color: "#5b93c7" },
   { name: "Redis", icon: redis },
-  { name: "Tailwind CSS", icon: tailwind },
-  { name: "git", icon: git },
-
-{ name: "Python", icon: python },
-{ name: "Django", icon: django },
-// { name: "Django REST Framework", icon: TbApi },
-{ name: "SQL", icon: sql },
-{ name: "Docker", icon: Docker },
-{ name: "AWS EC2", icon:Aws },
-{ name: "Microservices", icon: microservice }, // Placeholder - no direct icon exists
-
+  { name: "Celery", Icon: SiCelery, color: "#4fa863" },
+  { name: "OpenAI", Icon: SiOpenai, color: "#ffffff" },
+  { name: "Docker", icon: Docker },
+  { name: "AWS", icon: Aws },
+  { name: "Linux", Icon: SiLinux, color: "#fcc624" },
+  { name: "Nginx", Icon: SiNginx, color: "#009639" },
+  { name: "React JS", icon: reactjs },
+  { name: "Angular", Icon: SiAngular, color: "#dd0031" },
 ];
 
 
 
 const experiences = [
   {
-    title: "Full-Stack Developer",
-    company_name: "Bridgeon Solutions",
+    title: "Python Backend Developer",
+    company_name: "Nucore Software Solutions",
+    initials: "N",
+    iconBg: "#383E56",
+    date: "Dec 2025 - Present",
+    points: [
+      "Built nuBot, an LLM assistant that answers from the platform's complete live data, using function calling designed to add features without raising AI cost.",
+      "Built AI features that create issues from text or voice and generate custom alert mail templates.",
+      "Built an SLA reporting engine with business-day and timezone calculations, automated scheduling, report history and email delivery.",
+      "Built email systems using AWS SES, Lambda and the Gmail API, and HiveDesk email ticketing with reply threading, duplicate handling, ticket splitting and AI suggested replies.",
+      "Developed Flask REST APIs, improved PostgreSQL queries and fixed production issues.",
+    ],
+  },
+  {
+    title: "Python Backend Developer (Contract)",
+    company_name: "Byteboot Software Solutions",
+    initials: "B",
+    iconBg: "#383E56",
+    date: "Oct 2025 - Dec 2025",
+    points: [
+      "Built secure REST APIs with Django REST Framework for Ola Credit, a fintech application.",
+      "Integrated Experian, MetaMap, Samsung Knox and payment APIs.",
+      "Built credit scoring, customer onboarding and finance approval workflows.",
+    ],
+  },
+  {
+    title: "Python Developer",
+    company_name: "FitMyJob",
+    initials: "F",
+    iconBg: "#383E56",
+    date: "Feb 2025 - Sep 2025",
+    points: [
+      "Built Master Click, a local business listing and used-item marketplace, end to end using FastAPI, React.js, PostgreSQL and AWS S3, with WhatsApp OTP login, Razorpay payments and Google Maps search.",
+      "Handled the Master Click server: AWS setup, Linux, Nginx, deployment and maintenance.",
+      "Worked on the Django backend of the FitMyJob job portal as part of a team.",
+      "Integrated OpenAI to extract data from resumes and auto-fill candidate profiles, and built scheduled background jobs using APScheduler.",
+    ],
+  },
+  {
+    title: "Python Full-Stack Developer Intern",
+    company_name: "Bridgeon",
     icon: BridgeonLogo,
     iconBg: "#383E56",
-    date: "Augest 2024 ",
+    date: "Sep 2024 - Feb 2025",
     points: [
-      "Developed robust full-stack web applications using Django, Django REST Framework, and React.js.",
-      "Designed and implemented RESTful APIs and integrated them with dynamic frontend interfaces.",
-      "Participated in the development of FitMyJob, a real-world AI-integrated job application platform with role-based access.",
-      "Implemented asynchronous task queues using Celery and Redis for handling time-intensive operations.",
-      "Leveraged AWS EC2 and S3 for hosting and storage, ensuring high availability and performance.",
+      "Built REST APIs and React.js screens with Django and PostgreSQL.",
+      "Built a microservices job tracking app and a learning management system using Docker, Redis, Celery and AWS.",
     ],
   },
 ];
@@ -104,6 +137,61 @@ const experiences = [
 
 
 const projects = [
+  {
+    name: "Master Click",
+    description:
+      "A local business listing and used-item marketplace built end to end, including the AWS server setup. It has WhatsApp OTP login, Razorpay payments and Google Maps search.",
+    tags: [
+      {
+        name: "FastAPI",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "React",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "PostgreSQL",
+        color: "green-text-gradient",
+      },
+      {
+        name: "AWS",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "Nginx",
+        color: "white-text-gradient",
+      },
+    ],
+    image: masterclick,
+    source_code_links: {},
+    live_link: "https://masterclick.in",
+  },
+  {
+    name: "nuBot (AI Assistant)",
+    description:
+      "An LLM assistant inside a project management platform that answers from the platform's complete live data. It uses function calling that adds features without raising AI cost. Built at Nucore, so the code is private.",
+    tags: [
+      {
+        name: "LLM",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "Function calling",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "RAG",
+        color: "green-text-gradient",
+      },
+      {
+        name: "Flask",
+        color: "white-text-gradient",
+      },
+    ],
+    image: nubot,
+    source_code_links: {},
+  },
   {
     name: "Eduflow (LMS)",
     description:
@@ -138,7 +226,7 @@ live_link: "https://main.dlqfsrk4ru0i8.amplifyapp.com/"
   {
     name: "Job Journey",
     description:
-      "Job Journey is a personal job-tracking platform built with microservices. It lets users log applications, track statuses, and manage their job search. The auth service supports OTP login, Google/GitHub OAuth, and the project is Dockerized for easy deployment. A real-time chat system and job tracking modules are fully implemented.",
+      "Job Journey is a job-tracking platform built with microservices. It lets users log applications, track statuses, and manage their job search. The auth service supports OTP login, Google/GitHub OAuth, and the project is Dockerized for easy deployment. A real-time chat system and job tracking modules are fully implemented.",
     tags: [
       {
         name: "Django",
@@ -188,9 +276,9 @@ live_link: "https://main.dlqfsrk4ru0i8.amplifyapp.com/"
 
   },
   {
-    name: "Fitmyjob",
+    name: "FitMyJob",
     description:
-      "FitMyJob is a live, full-featured job portal platform that effectively connects job seekers with potential employers through a seamless and efficient interface. As part of the development team, I actively contribute to the running product by fixing bugs, adding new features, and continuously improving the overall performance to enhance user experience..",
+      "FitMyJob is a live job portal that connects job seekers with employers. I worked on its Django backend as part of a team, added OpenAI resume data extraction to auto-fill candidate profiles, and built scheduled background jobs with APScheduler.",
     tags: [
       {
         name: "Django",
@@ -204,40 +292,20 @@ live_link: "https://main.dlqfsrk4ru0i8.amplifyapp.com/"
         name: "DRF",
         color: "green-text-gradient",
       },
+      {
+        name: "OpenAI",
+        color: "pink-text-gradient",
+      },
+      {
+        name: "APScheduler",
+        color: "green-text-gradient",
+      },
 
     ],
     image: fitmyjob,
-    source_code_links: {
-  frontend: "#",
-  backend: "#",
-},
+    source_code_links: {},
 
 
-
-  },
-    {
-    name: "Velvora",
-    description:
-      "Velvora is an e-commerce platform focused on simplifying the online purchase of clothing items. It features secure JWT-based authentication, Razorpay integration for payments, cart and order system. An admin panel allows efficient product and category management used React.js, Tailwind CSS, Django, DRF, SQL, Razorpay, Postman, GitHub.",
-    tags: [
-      {
-        name: "react",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "Django",
-        color: "green-text-gradient",
-      },
-      {
-        name: "DRF",
-        color: "green-text-gradient",
-      },
-    ],
-    image: velvora,
-  source_code_links: {
-  frontend: "https://github.com/Dilshad0001/vilvora_react",
-  backend: "https://github.com/Dilshad0001/mykart",
-}
 
   },
 ];
