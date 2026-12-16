@@ -21,9 +21,8 @@ import Docker from "../assets/tech/docker.png"
 import Aws from "../assets/tech/aws.svg"
 import eduflow from "../assets/tech/eduflow.png"
 import fitmyjob from "../assets/tech/fitmyjob.png"
-import jobjourney from "../assets/tech/jobjourney.png"
 import masterclick from "../assets/tech/masterclick.svg"
-import nubot from "../assets/tech/nubot.svg"
+import nuhive from "../assets/tech/nuhive.svg"
 
 
 import BridgeonLogo from "../assets/company/bridgeonLogo.jpg";
@@ -167,9 +166,9 @@ const projects = [
     source_code_links: {},
   },
   {
-    name: "nuBot (AI Assistant)",
+    name: "Nuhive",
     description:
-      "An LLM assistant that answers from the platform's complete live data. It uses function calling designed to add features without raising AI cost. Built at Nucore Software Solutions.",
+      "A project management platform. I built nuBot, an LLM assistant that answers from the platform's complete live data using function calling designed to add features without raising AI cost, along with an SLA reporting engine, email systems and HiveDesk email ticketing.",
     tags: [
       {
         name: "LLM",
@@ -180,15 +179,19 @@ const projects = [
         color: "pink-text-gradient",
       },
       {
-        name: "RAG",
+        name: "Flask",
         color: "green-text-gradient",
       },
       {
-        name: "Flask",
+        name: "PostgreSQL",
         color: "white-text-gradient",
       },
+      {
+        name: "AWS SES",
+        color: "blue-text-gradient",
+      },
     ],
-    image: nubot,
+    image: nuhive,
     source_code_links: {},
   },
   {
@@ -214,43 +217,6 @@ const projects = [
       },
     ],
     image: fitmyjob,
-    source_code_links: {},
-  },
-  {
-    name: "Job Journey",
-    description:
-      "A microservices job tracking app built with Django, PostgreSQL and React.js screens, using Docker, Redis, Celery and AWS.",
-    tags: [
-      {
-        name: "Django",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "React",
-        color: "pink-text-gradient",
-      },
-      {
-        name: "Microservices",
-        color: "green-text-gradient",
-      },
-      {
-        name: "Docker",
-        color: "blue-text-gradient",
-      },
-      {
-        name: "Redis",
-        color: "white-text-gradient",
-      },
-      {
-        name: "Celery",
-        color: "green-text-gradient",
-      },
-      {
-        name: "AWS",
-        color: "blue-text-gradient",
-      },
-    ],
-    image: jobjourney,
     source_code_links: {},
   },
   {
